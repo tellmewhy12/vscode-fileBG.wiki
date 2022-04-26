@@ -22,6 +22,7 @@ FileBG.config = {
     jsonc: "https://wallpaperaccess.com/full/1555147.png",
     html: "https://wallpaperaccess.com/full/4868336.jpg",
     css: "https://p4.wallpaperbetter.com/wallpaper/285/806/562/css-css3-wallpaper-preview.jpg" // insert this with your image
+    <your language>: "<your wallpaper>"
 }
 ```
 
