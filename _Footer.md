@@ -1,0 +1,1 @@
+[Advanced Setup](https://github.com/mangoepic/vscode-fileBG/wiki/Setup)
